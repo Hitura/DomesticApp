@@ -1,0 +1,1 @@
+This is a home management app. The goal of this project is to create something like a calendar with prepopulated tasks for each person in the household to access and manage chores, appointments, and finances.
